@@ -72,7 +72,6 @@ target_link_libraries(killbots
     KF6::I18n
     KF6::IconThemes
     Qt6::Widgets
-    Qt6::Xml
 )
 
 install(TARGETS killbots ${KDE_INSTALL_TARGETS_DEFAULT_ARGS})
