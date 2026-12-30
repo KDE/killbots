@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the PACKAGE package.
 #
 # Translators:
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2026 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2024, 2026 Emir SARI <emir_sari@icloud.com>
 # Serdar Dalgıç <serdar@pardus.org.tr>, 2010.
 # obsoleteman <tulliana@gmail.com>, 2008-2009.
 # Volkan Gezer <volkangezer@gmail.com>, 2014, 2021.
@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kdegames-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:11+0000\n"
-"PO-Revision-Date: 2026-05-02 19:42+0300\n"
+"PO-Revision-Date: 2026-12-30 00:02+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Serdar SOYTETİR, Serdar Dalgıç"
+msgstr "Serdar SOYTETİR, Serdar DALGIÇ"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -36,7 +36,7 @@ msgstr "tulliana@gmail.com, serdar@pardus.org.tr"
 #, kde-format
 msgctxt "@label"
 msgid "Round:"
-msgstr "Raund:"
+msgstr "Raunt:"
 
 #: coordinator.cpp:106
 #, kde-format
@@ -60,7 +60,7 @@ msgstr "Enerji:"
 #, kde-format
 msgctxt "@info"
 msgid "Round complete."
-msgstr "Raund tamamlandı."
+msgstr "Raunt tamamlandı."
 
 #: coordinator.cpp:410
 #, kde-format
@@ -132,7 +132,7 @@ msgstr "Oyunun canlandırmalarının gösterileceği hızı ayarlar."
 #: killbots.kcfg:37
 #, kde-format
 msgid "Prevent the player from making fatal moves"
-msgstr "Oyuncunun ölümcül hareketler yapmasını engelle"
+msgstr "Oyuncunun ölümcül hamleler yapmasını engelle"
 
 #. i18n: ectx: whatsthis, entry (PreventUnsafeMoves), group (General)
 #: killbots.kcfg:38
@@ -162,7 +162,7 @@ msgstr "Oyunda kullanılacak kurallar dizisini seçer."
 #, kde-format
 msgctxt "@title:menu"
 msgid "Move"
-msgstr "Taşı"
+msgstr "Hamle"
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: killbotsui.rc:21
@@ -206,7 +206,7 @@ msgid ""
 "Author of Gnome Robots. Invented safe teleports, pushing junkheaps and fast "
 "robots."
 msgstr ""
-"Gnome Robotlarının yazarı. Güvenli ışınlanmayı, değersiz yığınları ve hızlı "
+"Gnome Robotlarının yazarı. Güvenli ışınlanmayı, hurda yığınları ve hızlı "
 "robotları keşfetti."
 
 #: mainwindow.cpp:60
@@ -285,7 +285,7 @@ msgstr "Yeni bir Oyun Başlat"
 #, kde-format
 msgctxt "@title:column round of the game"
 msgid "Round"
-msgstr "Raund"
+msgstr "Raunt"
 
 #: mainwindow.cpp:240 optionspage.cpp:28
 #, kde-format
@@ -345,9 +345,7 @@ msgstr "Boşluk"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Teleport safely if that action is enabled, otherwise teleport randomly"
-msgstr ""
-"Bu hareket mümkünse güvenli bir şekilde ışınla, aksi taktirde herhangi bir "
-"yere ışınla"
+msgstr "Bu eylem etkinse güvenli biçimde, değilse rastgele ışınla"
 
 #: mainwindow.cpp:263
 #, kde-format
@@ -373,7 +371,7 @@ msgstr "Komşu hücrelerdeki bütün düşmanları yok et"
 #, kde-format
 msgctxt "@action"
 msgid "Wait Out Round"
-msgstr "Bu Raundda Bekle"
+msgstr "Bu Rauntta Bekle"
 
 #: mainwindow.cpp:272
 #, kde-format
@@ -394,7 +392,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action"
 msgid "Move Up and Left"
-msgstr "Yukarı ve Sola Taşı"
+msgstr "Yukarı ve Sola Git"
 
 #: mainwindow.cpp:280
 #, kde-format
@@ -408,7 +406,7 @@ msgstr "Q"
 #, kde-format
 msgctxt "@action"
 msgid "Move Up"
-msgstr "Yukarı Taşı"
+msgstr "Yukarı Git"
 
 #: mainwindow.cpp:286
 #, kde-format
@@ -422,7 +420,7 @@ msgstr "W"
 #, kde-format
 msgctxt "@action"
 msgid "Move Up and Right"
-msgstr "Yukarı ve Sağa Taşı"
+msgstr "Yukarı ve Sağa Git"
 
 #: mainwindow.cpp:292
 #, kde-format
@@ -436,7 +434,7 @@ msgstr "E"
 #, kde-format
 msgctxt "@action"
 msgid "Move Left"
-msgstr "Sola Taşı"
+msgstr "Sola Git"
 
 #: mainwindow.cpp:298
 #, kde-format
@@ -464,7 +462,7 @@ msgstr "S"
 #, kde-format
 msgctxt "@action"
 msgid "Move Right"
-msgstr "Sağa Taşı"
+msgstr "Sağa Git"
 
 #: mainwindow.cpp:310
 #, kde-format
@@ -478,7 +476,7 @@ msgstr "D"
 #, kde-format
 msgctxt "@action"
 msgid "Move Down and Left"
-msgstr "Aşağı ve Sola Taşı"
+msgstr "Aşağı ve Sola Git"
 
 #: mainwindow.cpp:316
 #, kde-format
@@ -492,7 +490,7 @@ msgstr "Z"
 #, kde-format
 msgctxt "@action"
 msgid "Move Down"
-msgstr "Aşağı Taşı"
+msgstr "Aşağı Git"
 
 #: mainwindow.cpp:322
 #, kde-format
@@ -506,7 +504,7 @@ msgstr "X"
 #, kde-format
 msgctxt "@action"
 msgid "Move Down and Right"
-msgstr "Aşağı ve Sağa Taşı"
+msgstr "Aşağı ve Sağa Git"
 
 #: mainwindow.cpp:328
 #, kde-format
@@ -562,7 +560,7 @@ msgstr "&Canlandırma hızı:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Prevent &unsafe moves"
-msgstr "Güvensiz hareketleri &engelle"
+msgstr "Güvensiz hamleleri &engelle"
 
 #: optionspage.cpp:68
 #, kde-format
@@ -592,25 +590,25 @@ msgstr "Oyun ızgarasındaki sütun sayısı"
 #: rulesetbase.kcfg:28
 #, kde-format
 msgid "Number of regular enemies in first round"
-msgstr "İlk raunddaki normal düşman sayısı"
+msgstr "İlk raunttaki normal düşman sayısı"
 
 #. i18n: ectx: label, entry (EnemiesAddedEachRound), group (KillbotsRuleset)
 #: rulesetbase.kcfg:32
 #, kde-format
 msgid "Number of regular enemies added in each new round"
-msgstr "Her yeni raundda eklenen normal düşman sayısı"
+msgstr "Her yeni rauntta eklenen normal düşman sayısı"
 
 #. i18n: ectx: label, entry (FastEnemiesAtGameStart), group (KillbotsRuleset)
 #: rulesetbase.kcfg:36
 #, kde-format
 msgid "Number of fast enemies in first round"
-msgstr "İlk raunddaki hızlı düşman sayısı"
+msgstr "İlk raunttaki hızlı düşman sayısı"
 
 #. i18n: ectx: label, entry (FastEnemiesAddedEachRound), group (KillbotsRuleset)
 #: rulesetbase.kcfg:40
 #, kde-format
 msgid "Number of fast enemies added in each new round"
-msgstr "Her yeni raundda eklenen hızlı düşman sayısı"
+msgstr "Her yeni rauntta eklenen hızlı düşman sayısı"
 
 #. i18n: ectx: label, entry (FastEnemiesArePatient), group (KillbotsRuleset)
 #: rulesetbase.kcfg:44
@@ -637,19 +635,19 @@ msgstr "İlk raundun başındaki enerji"
 #: rulesetbase.kcfg:57
 #, kde-format
 msgid "Energy awarded for completing a round"
-msgstr "Tamamlanan her raund için enerji ödülü"
+msgstr "Tamamlanan her raunt için enerji ödülü"
 
 #. i18n: ectx: label, entry (MaxEnergyAtGameStart), group (KillbotsRuleset)
 #: rulesetbase.kcfg:62
 #, kde-format
 msgid "Maximum energy cap in first round"
-msgstr "İlk raunddaki en yüksek enerji sınırı"
+msgstr "İlk raunttaki en yüksek enerji sınırı"
 
 #. i18n: ectx: label, entry (MaxEnergyAddedEachRound), group (KillbotsRuleset)
 #: rulesetbase.kcfg:66
 #, kde-format
 msgid "Increase in maximum energy cap for each new round"
-msgstr "Her yeni raundda en yüksek enerji sınırındaki artış"
+msgstr "Her yeni rauntta en yüksek enerji sınırındaki artış"
 
 #. i18n: ectx: label, entry (SafeTeleportEnabled), group (KillbotsRuleset)
 #: rulesetbase.kcfg:70
@@ -679,26 +677,25 @@ msgstr "Buharlaştırıcı kullanmanın bedeli"
 #: rulesetbase.kcfg:93
 #, kde-format
 msgid "Number of junkheaps that can be pushed at once"
-msgstr "Bir kerede ittirilebilecek değersiz yığın sayısı"
+msgstr "Bir kerede ittirilebilecek hurda yığını sayısı"
 
 #. i18n: ectx: label, entry (SquaskKillsEnabled), group (KillbotsRuleset)
 #: rulesetbase.kcfg:97
 #, kde-format
 msgid "Player can destroy enemies with a pushed junkheap"
-msgstr "Oyuncu düşmanlarını gereksiz yığınlarla yok edebilir"
+msgstr "Oyuncu düşmanlarını hurda yığınlarıyla yok edebilir"
 
 #. i18n: ectx: label, entry (JunkheapsAtGameStart), group (KillbotsRuleset)
 #: rulesetbase.kcfg:101
 #, kde-format
 msgid "Junkheaps placed on grid at start of first round"
-msgstr ""
-"Birinci raundun başında oyun ızgarasına yerleştirilmiş gereksiz yığınlar"
+msgstr "Birinci raundun başında oyun ızgarasına yerleştirilmiş hurda yığınları"
 
 #. i18n: ectx: label, entry (JunkheapsAddedEachRound), group (KillbotsRuleset)
 #: rulesetbase.kcfg:105
 #, kde-format
 msgid "Junkheaps added to the grid for each new round"
-msgstr "Her yeni raundda oyun ızgarasına eklenmiş gereksiz yığınlar"
+msgstr "Her yeni rauntta oyun ızgarasına eklenmiş hurda yığınları"
 
 #. i18n: ectx: label, entry (PointsPerEnemyKilled), group (KillbotsRuleset)
 #: rulesetbase.kcfg:110
@@ -728,14 +725,14 @@ msgstr "Raundun bitmesi beklenirken yok edilen her düşman için enerji ödül�
 #: rulesetbase.kcfg:130
 #, kde-format
 msgid "Points awarded for each enemy destroyed with a pushed junkheap"
-msgstr "İttirilen gereksiz yığınla yok edilen düşman başına puan ödülü"
+msgstr "İttirilen hurda yığınıyla yok edilen düşman başına puan ödülü"
 
 #. i18n: ectx: label, entry (SquashKillEnergyBonus), group (KillbotsRuleset)
 #: rulesetbase.kcfg:135
 #, kde-format
 msgid "Energy awarded for each enemy destroyed with a pushed junkheap"
 msgstr ""
-"İttirilen gereksiz yığınla yok edilen düşman başına verilen enerji ödülü"
+"İttirilen hurda yığınıyla yok edilen düşman başına verilen enerji ödülü"
 
 #. i18n: ectx: label, entry (PointsPerEnergyAboveMax), group (KillbotsRuleset)
 #: rulesetbase.kcfg:140
